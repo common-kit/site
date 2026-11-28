@@ -2,10 +2,10 @@
 // DRAFT: every value marked TODO must be settled (and a lawyer should review both pages) before launch.
 
 export const legal = {
-  /** The legal entity that runs the hosted service. TODO: the registered company name. */
-  entity: 'Common Kit',
-  /** Governing law and courts. TODO: the state where the company is registered. */
-  governingState: '[State]',
+  /** The legal entity that runs the hosted service. */
+  entity: 'Common Kit LLC',
+  /** Governing law and courts: where the company is registered. */
+  governingState: 'Delaware',
   /** TODO: create these mailboxes before publishing. */
   privacyEmail: 'privacy@commonkit.app',
   supportEmail: 'support@commonkit.app',

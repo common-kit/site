@@ -10,7 +10,5 @@ export const legal = {
   privacyEmail: 'privacy@commonkit.app',
   supportEmail: 'support@commonkit.app',
   /** Shown as "Last updated" on both pages. */
-  updated: 'November 28, 2026',
-  /** Who hosts the database: Vercel's Postgres, which Neon runs. */
-  databaseHost: 'Neon, through Vercel'
+  updated: 'November 28, 2026'
 };

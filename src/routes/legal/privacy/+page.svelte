@@ -2,11 +2,10 @@
   import Seo from '#lib/Seo.svelte';
   import { legal } from '#lib/legal.ts';
 
-  const { entity, privacyEmail, databaseHost } = legal;
+  const { entity, privacyEmail } = legal;
 
   const providers = [
-    { name: 'Vercel', does: 'Hosts our website and apps', gets: 'Everything you send to the apps, in transit, and technical logs' },
-    { name: databaseHost, does: 'Hosts our database', gets: 'The data you store in the apps' },
+    { name: 'Vercel', does: 'Hosts our website, apps and database', gets: 'The data you store in the apps, and technical logs' },
     { name: 'Stripe', does: 'Takes payments and works out sales tax', gets: 'Your name, email, billing address and card' },
     { name: 'Resend', does: 'Sends account emails, such as password resets', gets: 'Your email address and the email we send' },
     { name: 'OpenRouter, and the AI model it sends a request to', does: 'Writes summaries and recommendations', gets: 'Facts about your business (see “AI”)' },

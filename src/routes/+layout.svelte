@@ -36,6 +36,8 @@
       <a href="/apps/" aria-current={page.url.pathname === '/apps/' ? 'page' : undefined}>The apps</a>
       <a href="/pricing/" aria-current={page.url.pathname === '/pricing/' ? 'page' : undefined}>Pricing</a>
       <a href="/#approach">Why Common Kit</a>
+      <a href="/legal/privacy/" aria-current={page.url.pathname === '/legal/privacy/' ? 'page' : undefined}>Privacy</a>
+      <a href="/legal/terms/" aria-current={page.url.pathname === '/legal/terms/' ? 'page' : undefined}>Terms</a>
     </nav>
   </div>
 </footer>

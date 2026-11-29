@@ -2,3 +2,6 @@ node_modules/
 .svelte-kit/
 dist/
 .DS_Store
+
+# The site uses npm (package-lock.json); a pnpm lock file would make Vercel switch package managers.
+pnpm-lock.yaml
